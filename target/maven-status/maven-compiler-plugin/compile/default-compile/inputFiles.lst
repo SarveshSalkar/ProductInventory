@@ -1,0 +1,5 @@
+/home/sarvesh/Projects/product-inventory/src/main/java/com/example/inventory/ProductInventoryApplication.java
+/home/sarvesh/Projects/product-inventory/src/main/java/com/example/inventory/controller/ProductController.java
+/home/sarvesh/Projects/product-inventory/src/main/java/com/example/inventory/model/Product.java
+/home/sarvesh/Projects/product-inventory/src/main/java/com/example/inventory/repository/ProductRepository.java
+/home/sarvesh/Projects/product-inventory/src/main/java/com/example/inventory/service/ProductService.java
